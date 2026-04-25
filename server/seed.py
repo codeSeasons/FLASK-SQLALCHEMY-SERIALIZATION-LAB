@@ -4,10 +4,10 @@ from app import app
 from models import db, Customer, Review, Item
 
 with app.app_context():
-
-    Customer.query.delete()
+    db.create_all()
     Review.query.delete()
     Item.query.delete()
+    Customer.query.delete()
 
     customer1 = Customer(name='Tal Yuri')
     customer2 = Customer(name='Raha Rosario')
