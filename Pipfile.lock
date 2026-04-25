@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "2a8aae99cd31ac9da613f0975aa66a41ecb6dfb9f3de380f694aa83901e05b4e"
+            "sha256": "000f4a9276c4bb878bbf00b58c4d48d32704e0addef3344e1173c6cc77e73dd3"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -344,12 +344,12 @@
         },
         "marshmallow": {
             "hashes": [
-                "sha256:5d2371bbe42000f2b3fb5eaa065224df7d8f8597bc19a1bbfa5bfe7fba8da889",
-                "sha256:684939db93e80ad3561392f47be0230743131560a41c5110684c16e21ade0a5c"
+                "sha256:013fa8a3c4c276c24d26d84ce934dc964e2aa794345a0f8c7e5a7191482c8a73",
+                "sha256:bbe2adb5a03e6e3571b573f42527c6fe926e17467833660bebd11593ab8dfd57"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.8'",
-            "version": "==3.20.1"
+            "markers": "python_version >= '3.9'",
+            "version": "==3.26.2"
         },
         "matplotlib-inline": {
             "hashes": [
