@@ -13,7 +13,7 @@ ipdb = "0.13.9"
 importlib-metadata = "6.0.0"
 importlib-resources = "5.10.0"
 Faker = "14.2.0"
-marshmallow = "3.20.1"
+marshmallow = "3.26.2"
 
 
 [requires]
